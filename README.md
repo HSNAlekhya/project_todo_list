@@ -1,4 +1,4 @@
-To-Do List Application:
+TO-DO LIST APPLICATION:
 
 
 Welcome to the To-Do List application, a clean and simple tool designed to help you stay organized and keep track of your daily tasks.
